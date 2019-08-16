@@ -1,4 +1,4 @@
-The world of Rich Context is interdisciplinary in nature, and some of the disciplines involved may tend to use mutually unintelligible dialects.
+The world of Rich Context is interdisciplinary in nature, and some of the disciplines involved tend to use some mutually unintelligible definitions for specialized terms.
 For example...
 
 # microdata
