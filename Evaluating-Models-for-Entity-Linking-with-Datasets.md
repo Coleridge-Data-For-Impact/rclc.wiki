@@ -8,6 +8,6 @@ If all D datasets do not appear in the Top5, the ranking reverts back to a _Top5
 To illustrate the relevance ranking, see:
 ![Relevance Up To D](https://github.com/Coleridge-Initiative/rclc/blob/master/docs/uptod.png)
 
-Also, each predicted dataset must be accompanied by an estimate for the uncertainty of that prediction.
+If possible with the modeling approach, each predicted dataset should be accompanied by an estimate for the uncertainty of that prediction.
 
-Notebooks which get used to evaluate models must calculate these two metrics for each publication, along with the aggregate rate of correct datasets appearing in the `Top5uptoD` entries across all publications in the corpus.
+Notebooks used to evaluate models must calculate these two metrics for each publication, along with the aggregate rate of correct datasets appearing in the `Top5uptoD` entries across all publications in the corpus.
