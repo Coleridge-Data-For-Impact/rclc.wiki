@@ -1,4 +1,4 @@
-The [corpus](corpus.ttl) for this challenge provides a graph of research publications linked with their datasets, and serialized in [TTL format](https://www.w3.org/TR/turtle/).
+The [corpus](https://github.com/Coleridge-Initiative/rclc/blob/master/corpus.ttl) for this machine learning competition provides a graph of research publications linked with their datasets, which is serialized in [TTL format](https://www.w3.org/TR/turtle/).
 This uses the [ADRF vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary), which in turn is based on [DCAT](https://www.w3.org/TR/vocab-dcat/), etc.
 
 Each publication has properties for *uuid*, *title*, *journal*, an optional *doi*, plus a URL for an *open access pdf* – plus, a list of datasets used in that research. 
