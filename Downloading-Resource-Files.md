@@ -14,4 +14,4 @@ Known issues when running this script on the v0.1.5 corpus file:
 
  - unable to download publication pdf files embedded in an HTML page (for example: on epdf links in onlinelibrary.wiley.com, reader.elsevier.com html file)
 
-@philipskokoh
+kudos: [@philipskokoh](https://github.com/philipskokoh)
