@@ -6,6 +6,8 @@ Each dataset has properties for *uuid*, *name*, and *provider*.
 
 These linked data annotations have been verified by domain experts.
 
+Note that the names in the `dct:alternative` field are just informational, and for the purposes of the competition the ML models in don't need to use them in any way. Those alternative names are what our human annotators have encountered when reading PDFs to identify dataset references manually.
+
 The corpus is provided in both [TTL](https://www.w3.org/TR/turtle/) and [JSON-LD](https://json-ld.org/) serialization formats.
 The former is more human-readable while the latter is generally more broadly usable for machines.
 We provide code to convert between the two formats.
