@@ -21,7 +21,7 @@ from the public S3 bucket.
 Download the corpus PDFs and other resource files:
 
 ```
-python bin/download_resources.py
+python bin/download_resources.py --logger errors.txt
 ```
 
 The PDF files get stored in the `resources/pub/pdf` subdirectory.
