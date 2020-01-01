@@ -12,8 +12,9 @@ These linked data annotations have been verified by domain experts.
 
 | entity | persistent identifier | required fields | optional fields | notes |
 |---|---|---|---|---|
-| _dataset_ | [ADRF vocab ID](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary#Dataset) | `id`, `title`, `provider` | `url`, `alt_title` (list), `doi`, `description`, `date` | &nbsp; |
-| _publication_ | [DOI](https://www.doi.org/) | `id`, `title`, `datasets` (list), `journal` | `url`, `pdf` (open access URL) | open access PDFs are downloaded and provided in a [public S3 bucket](https://github.com/Coleridge-Initiative/rclc/wiki/Downloading-Resource-Files) |
+| _dataset_ | [ADRF vocab ID](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary#Dataset) | `id`, `title`, `provider` | `doi`, `url`, `alt_title` (list), `description`, `date` | &nbsp; |
+| _provider_ | [ROR](https://ror.org/) | `id`, `title` | `ror`, `url`, `description` | &nbsp; |
+| _publication_ | [DOI](https://www.doi.org/) | `id`, `title`, `datasets` (list), `journal` | `doi`, `url`, `pdf` (open access URL) | open access PDFs are downloaded and provided in a [public S3 bucket](https://github.com/Coleridge-Initiative/rclc/wiki/Downloading-Resource-Files) |
 | _journal_ | [ISSN](http://www.issn.org/) | `id`, `titles` (list), `issn` (list) | `url` | first element in `titles` list is the [ISO 4](https://en.wikipedia.org/wiki/ISO_4) standard abbreviation; first element in `issn` list is the [linking ISSN](https://www.issn.org/understanding-the-issn/assignment-rules/the-issn-l-for-publications-on-multiple-media/) |
 
 
