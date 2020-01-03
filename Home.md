@@ -2,6 +2,7 @@ Wiki for the Rich Context leaderboard competition -- see the "Table of Contents"
 
 ![Rich Context knowledge graph](https://github.com/Coleridge-Initiative/rclc/blob/master/docs/corpus.png)
 
-<div><span style="color:orange; font-size:20px;">&#x25CF;</span> <strong>96</strong> providers (orange)</div><div><span style="color:red; font-size:20px;">&#x25CF;</span> <strong>175</strong> datasets (red)</div><div><span style="color:green; font-size:20px;">&#x25CF;</span> <strong>568</strong> journals (green) </div><div><span style="color:blue; font-size:20px;">&#x25CF;</span> <strong>1491</strong> publications (blue)</div>
-
-
+ - ![#ffa500](https://placehold.it/15/ffa500/000000?text=+) `96 providers`
+ - ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) `175 datasets`
+ - ![#008000](https://placehold.it/15/008000/000000?text=+) `568 journals`
+ - ![#0000ff](https://placehold.it/15/0000ff/000000?text=+) `1491 publications`
