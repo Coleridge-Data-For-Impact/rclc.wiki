@@ -16,11 +16,12 @@ These linked data annotations have been verified by domain experts.
 | _provider_ | [ROR](https://ror.org/) | `id`, `title` | `ror`, `url`, `description` | &nbsp; |
 | _publication_ | [DOI](https://www.doi.org/) | `id`, `title`, `datasets` (list), `journal` | `doi`, `url`, `pdf` (open access URL) | open access PDFs are downloaded and provided in a [public S3 bucket](https://github.com/Coleridge-Initiative/rclc/wiki/Downloading-Resource-Files) |
 | _journal_ | [ISSN](http://www.issn.org/) | `id`, `titles` (list), `issn` (list) | `url` | first element in `titles` list is the [ISO 4](https://en.wikipedia.org/wiki/ISO_4) standard abbreviation; first element in `issn` list is the [linking ISSN](https://www.issn.org/understanding-the-issn/assignment-rules/the-issn-l-for-publications-on-multiple-media/) |
+| _author_ | [ORCID](https://orcid.org/) | `id`, `title` | `orcid`, `url` | &nbsp; |
 
 
 ## Usage
 
-For examples of how to read and write the corpus files in Python -- both in TTL and JSON-LD formats -- see the `write_corpus()` method in <https://github.com/NYU-CI/RCGraph/blob/master/gen_ttl.py>
+For examples of how to read and write the corpus files in Python -- both in TTL and JSON-LD formats -- see the `write_corpus()` method in the [`gen_ttl.py`](https://github.com/Coleridge-Initiative/RCGraph/blob/master/gen_ttl.py) script.
 
 The corpus will be extended over time, with updates managed using GitHub tags and versioning. 
 After each update, previous entries in the leaderboard will get re-evaluated.
