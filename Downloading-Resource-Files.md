@@ -27,25 +27,24 @@ python bin/download_resources.py --logger errors.txt
 The PDF files get stored in the `resources/pub/pdf` subdirectory.
 
 
-## Extract text from PDFs
+## Extracting text from PDFs 
 
-We use `science-parse` to extract text from research publications.
-Download the latest `science-parse-cli-assembly-*.jar` from the
-<https://github.com/allenai/science-parse/releases>
-and copy that JAR file into the `lib/` subdirectory.
-
-Then run the `science-parse` CLI to extract text from the PDF files,
-and be sure to use the correct version number for the JAR that you
-downloaded:
-
+We use `Parsr` to extract text and JSON from research publications. The quickest way to install and run the Parsr API is through the [docker image](https://hub.docker.com/r/axarev/parsr): 
 ```
-mkdir -p resources/pub/json
-SPJAR=lib/science-parse-cli-assembly-2.0.3.jar
-java -jar $SPJAR -o ./resources/pub/json ./resources/pub/pdf
+docker pull axarev/parsr
+```
+To run the API, issue:
+```
+docker run -p 3001:3001 axarev/parsr
+```
+ _-- The advanced guide is available [here](https://github.com/axa-group/Parsr). --_ 
+
+Then run the `parsr.py` script to extract text and JSON from the PDF files:
+```
+python bin/parsr.py
 ```
 
-That command will download multiple resources from the Allan AI public
-datastore, which may take several minutes.
+The outputs will be saved in `json` and `text` folders. It might be quite time-consuming though. Please be patient.
 
 
 ## Upload PDF and JSON files
