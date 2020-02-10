@@ -4,6 +4,7 @@ To install the Python library dependencies:
 
 ```
 pip install -r requirements.txt
+python3 -m spacy download en_core_web_sm
 ```
 
 
