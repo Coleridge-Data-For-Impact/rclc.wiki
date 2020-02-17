@@ -42,7 +42,7 @@ docker run -p 3001:3001 axarev/parsr
 
 Then run the `parsr.py` script to extract text and JSON from the PDF files:
 ```
-python bin/parsr.py
+python bin/parsr.py localhost:3001
 ```
 
 The outputs will be saved in `json` and `text` folders. It might be quite time-consuming though. Please be patient.
@@ -52,8 +52,13 @@ The outputs will be saved in `json` and `text` folders. It might be quite time-c
 
 **For those on the NYU-CI team who update the corpus:**
 
-Upload the PDF files (open access publications) and JSON files
-(extracted text) to the public S3 bucket:
+You will need to have your `.aws` directory configured with keys, etc.
+
+Then upload to the public S3 bucket:
+
+  - PDF files (open access publications)
+  - JSON files (extracted text)
+  - TEXT files (raw text)
 
 ```
 python bin/upload_s3.py
@@ -75,6 +80,7 @@ directory structure used for resources in this repo:
   - corpus_docs
     - pdf
     - json
+    - text
 ```
 
 
@@ -82,6 +88,10 @@ directory structure used for resources in this repo:
 
 Known issues when running this script on the v0.1.5 corpus file:
 
- - unable to download publication pdf files embedded in an HTML page (for example: on epdf links in onlinelibrary.wiley.com, reader.elsevier.com html file)
+ - `unable to download publication pdf files embedded in an HTML page`  
+(for example: on epdf links in `onlinelibrary.wiley.com`, `reader.elsevier.com`)
 
-kudos: [@philipskokoh](https://github.com/philipskokoh)
+kudos:
+[@philipskokoh](https://github.com/philipskokoh), 
+[@srand525](https://github.com/srand525),
+[@JasonZhangzy1757](https://github.com/JasonZhangzy1757)
