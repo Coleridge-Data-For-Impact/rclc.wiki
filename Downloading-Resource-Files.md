@@ -48,17 +48,17 @@ python bin/parsr.py localhost:3001
 The outputs will be saved in `json` and `text` folders. It might be quite time-consuming though. Please be patient.
 
 
-## Upload PDF and JSON files
+## Upload PDF/JSON/TXT files
 
 **For those on the NYU-CI team who update the corpus:**
 
-You will need to have your `.aws` directory configured with keys, etc.
+First, you need to have your `.aws` directory configured with keys, etc.
 
 Then upload to the public S3 bucket:
 
   - PDF files (open access publications)
-  - JSON files (extracted text)
-  - TEXT files (raw text)
+  - JSON files (semi-structured extracted text)
+  - TXT files (raw text)
 
 ```
 python bin/upload_s3.py
@@ -78,9 +78,10 @@ directory structure used for resources in this repo:
 ```
 - richcontext
   - corpus_docs
-    - pdf
-    - json
-    - text
+    - pub
+      - pdf
+      - json
+      - txt
 ```
 
 
