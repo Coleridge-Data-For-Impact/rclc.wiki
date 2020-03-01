@@ -8,16 +8,23 @@ python3 -m spacy download en_core_web_sm
 ```
 
 
-## Download Parsed PDFs
+## Download Resource Files from S3
 
-The `bin/download_s3.py` script provides example code for downloading
-PDF files (open access publications) and JSON files (extracted text)
-from the public S3 bucket.
+Resource files for the corpus have already been downloaded and processed.
+The following provides means to access that.
+
+First, you need to have your `.aws` directory configured with valid keys, 
+etc., for S3 access before the following script will work. The bucket is 
+readable by the public, even so the `boto3` library for requires keys for 
+a valid AWS user account.
+
+Then adapt the `bin/download_s3.py` script as example code to download
+the PDF files (open access publications), JSON files (semi-structured 
+extracted text), and TXT files (raw extracted text) from the public S3 
+bucket. You will need to modify or adapt that code.
 
 
 ## Collecting Open Access PDFs
-
-**For those on the NYU-CI team who update the corpus:**
 
 Download the corpus PDFs and other resource files:
 
@@ -45,16 +52,23 @@ Then run the `parsr.py` script to extract text and JSON from the PDF files:
 python bin/parsr.py localhost:3001
 ```
 
-The outputs will be saved in `json` and `text` folders. It might be quite time-consuming though. Please be patient.
+The outputs will be saved in `json` and `text` folders. It might be quite 
+time-consuming though. Please be patient.
+
+Also, there is a known error rate associated with `Parsr`. As a contingency,
+use the following script to extract text for the PDF files which `Parsr` 
+does not handle:
+
+```
+python bin/extract_text.py
+```
 
 
 ## Upload PDF/JSON/TXT files
 
 **For those on the NYU-CI team who update the corpus:**
 
-First, you need to have your `.aws` directory configured with keys, etc.
-
-Then upload to the public S3 bucket:
+Upload to the public S3 bucket:
 
   - PDF files (open access publications)
   - JSON files (semi-structured extracted text)
