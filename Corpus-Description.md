@@ -17,6 +17,7 @@ These linked data annotations have been verified by domain experts.
 | _publication_ | [DOI](https://www.doi.org/) | `id`, `title`, `datasets` (list), `journal` | `doi`, `url`, `pdf` (open access URL) | open access PDFs are downloaded and provided in a [public S3 bucket](https://github.com/Coleridge-Initiative/rclc/wiki/Downloading-Resource-Files) |
 | _journal_ | [ISSN](http://www.issn.org/) | `id`, `titles` (list), `issn` (list) | `url` | first element in `titles` list is the [ISO 4](https://en.wikipedia.org/wiki/ISO_4) standard abbreviation; first element in `issn` list is the [linking ISSN](https://www.issn.org/understanding-the-issn/assignment-rules/the-issn-l-for-publications-on-multiple-media/) |
 | _author_ | [ORCID](https://orcid.org/) | `id`, `title` | `orcid`, `url` | &nbsp; |
+| _topic_ | [madsrdf:Authority](http://id.loc.gov/ontologies/madsrdf/v1.html#c_Authority)  | `label` | &nbsp; | &nbsp; |
 
 
 ## Usage
