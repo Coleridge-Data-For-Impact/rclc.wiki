@@ -19,8 +19,7 @@ readable by the public, even so the `boto3` library for requires keys for
 a valid AWS user account.
 
 Then adapt the `bin/download_s3.py` script as example code to download
-the PDF files (open access publications), JSON files (semi-structured 
-extracted text), and TXT files (raw extracted text) from the public S3 
+the PDF files (open access publications) and TXT files (raw extracted text) from the public S3 
 bucket. You will need to modify or adapt that code.
 
 
